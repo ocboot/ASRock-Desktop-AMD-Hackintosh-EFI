@@ -1,0 +1,42 @@
+{
+  "repo": "ASRock-Desktop-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Desktop",
+  "display_name": "ASRock Desktop AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASRock Desktop AMD (3 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "amd",
+    "asrock"
+  ],
+  "models": [
+    {
+      "rel": "台式机/AMD/ASRock/AB350M-HDV",
+      "slug": "asrock-ab350m-hdv-efi",
+      "title_en": "ASRock AB350M-HDV",
+      "folder": "ASRock-AB350M-HDV",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/ASRock/X300M-STX",
+      "slug": "asrock-x300m-stx-efi",
+      "title_en": "ASRock X300M-STX",
+      "folder": "ASRock-X300M-STX",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/ASRock/X570 STEEL LEGEND",
+      "slug": "asrock-x570-steel-legend-radeon-efi",
+      "title_en": "ASRock X570 Steel Legend Radeon VII",
+      "folder": "ASRock-X570-Steel-Legend-Radeon-VII",
+      "version": "1.0.8"
+    }
+  ]
+}

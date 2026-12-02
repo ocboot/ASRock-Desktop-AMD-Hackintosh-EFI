@@ -1,49 +1,36 @@
-# ASRock Desktop AMD — OpenCore Hackintosh EFI
+<p align="center">
+  <img src="./cover.webp" alt="ASRock Desktop AMD Hackintosh EFI" width="720" />
+</p>
 
-[![OpenCore](https://img.shields.io/badge/OpenCore-1.0.8-blue.svg)](https://github.com/acidanthera/OpenCorePkg) [![Platform](https://img.shields.io/badge/Platform-AMD-lightgrey.svg)](https://ocboot.com) [![Models](https://img.shields.io/badge/Models-3-green.svg)](https://ocboot.com)
+<h1 align="center">ASRock Desktop AMD — OpenCore EFI</h1>
 
-<!-- Optional: place banner.webp in this _github/ folder and uncomment the line below -->
-<!-- ![Banner](./banner.webp) -->
+<p align="center">
+  <a href="https://github.com/acidanthera/OpenCorePkg"><img src="https://img.shields.io/badge/OpenCore-1.0.8-blue.svg" alt="OpenCore 1.0.8" /></a>
+  <img src="https://img.shields.io/badge/Platform-AMD-lightgrey.svg" alt="AMD" />
+  <a href="https://ocboot.com"><img src="https://img.shields.io/badge/Website-ocboot.com-green.svg" alt="ocboot.com" /></a>
+</p>
 
-Tested OpenCore **1.0.8** EFI configurations for **ASRock Desktop AMD** (Desktop, AMD).
-All configurations are maintained and updated at **[ocboot.com](https://ocboot.com)**.
+<p align="center">
+  OpenCore EFI configurations for <strong>ASRock Desktop AMD</strong> (Desktop, AMD).<br />
+  Full hardware specs, BIOS notes, and installation guides are available on <a href="https://ocboot.com">ocboot.com</a>.
+</p>
 
 ## Supported Models
 
-| Model | CPU | GPU | Verified macOS | Download |
-|---|---|---|---|---|
-| **ASRock AB350M-HDV** | - | - | macOS | [Download 7z](https://github.com/ocboot/ASRock-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASRock-AB350M-HDV-EFI.7z) · [Details](https://ocboot.com/asrock-ab350m-hdv-efi/) |
-| **ASRock X300M-STX** | - | - | macOS | [Download 7z](https://github.com/ocboot/ASRock-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASRock-X300M-STX-EFI.7z) · [Details](https://ocboot.com/asrock-x300m-stx-efi/) |
-| **ASRock X570 Steel Legend Radeon VII** | - | - | macOS | [Download 7z](https://github.com/ocboot/ASRock-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASRock-X570-Steel-Legend-Radeon-VII-EFI.7z) · [Details](https://ocboot.com/asrock-x570-steel-legend-radeon-efi/) |
+- **ASRock AB350M-HDV** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASRock-AB350M-HDV-EFI.7z) · [Details](https://ocboot.com/asrock-ab350m-hdv-efi/)
+- **ASRock X300M-STX** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASRock-X300M-STX-EFI.7z) · [Details](https://ocboot.com/asrock-x300m-stx-efi/)
+- **ASRock X570 Steel Legend Radeon VII** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASRock-X570-Steel-Legend-Radeon-VII-EFI.7z) · [Details](https://ocboot.com/asrock-x570-steel-legend-radeon-efi/)
 
-## Model Notes & BIOS Settings
+## Installation Guide
 
-### ASRock AB350M-HDV
+- Follow the official **[Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)** for USB creation, BIOS configuration, and macOS installation.
+- Remember to generate your own unique SMBIOS (`PlatformInfo -> Generic`) before booting (serial numbers are intentionally cleared).
 
-Ryzen 5 5500GT iGPU-only build. You must configure the BIOS according to the instructions in the EFI package's BIOS settings guide; otherwise, macOS will not install or boot properly.
+## Disclaimer
 
-### ASRock X300M-STX
-
-STX mini-PC form factor build.
-
-AMD iGPU-only installation: the iGPU is accelerated, but hardware video decoding is not supported, and there is no working microphone. Be sure to update the BIOS to the latest version (1.80F was the latest at the time of installation).
-
-- BIOS must be updated to the latest version (1.80F at the time of testing)
-- AMD iGPU-only setup; no hardware video decoding
-- No microphone
-
-### ASRock X570 Steel Legend Radeon VII
-
-It is recommended to flash the BIOS to the latest version first.
-
-Notes: In "About This Mac", the processor name cannot be customized to show the actual CPU model; this is purely cosmetic and does not affect performance. Additionally, there is a shutdown-causes-reboot issue with no known fix at this time.
+- Shared for **free** for personal learning and technical exchange only. Reselling is strictly prohibited.
+- Always back up important data before modifying your EFI or installing macOS.
 
 ---
 
-## Usage
-
-1. Download the `.7z` archive for your exact model from the **[Releases](https://github.com/ocboot/ASRock-Desktop-AMD-Hackintosh-EFI/releases)** page.
-2. Generate your own unique SMBIOS (`PlatformInfo -> Generic`) using GenSMBIOS before booting (serial numbers are intentionally cleared).
-3. Refer to the model-specific notes above for BIOS configuration.
-
-Maintained by **[OCBoot](https://ocboot.com)**.
+<p align="center">Maintained by <a href="https://ocboot.com"><strong>OCBoot</strong></a></p>

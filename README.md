@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **ASRock AB350M-HDV** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASRock-AB350M-HDV-EFI.7z) · [Details](https://ocboot.com/asrock-ab350m-hdv-efi/)
-- **ASRock X300M-STX** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASRock-X300M-STX-EFI.7z) · [Details](https://ocboot.com/asrock-x300m-stx-efi/)
-- **ASRock X570 Steel Legend Radeon VII** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASRock-X570-Steel-Legend-Radeon-VII-EFI.7z) · [Details](https://ocboot.com/asrock-x570-steel-legend-radeon-efi/)
+- **ASRock AB350M-HDV** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASRock-AB350M-HDV-EFI.7z) · [Details](https://ocboot.com/asrock-ab350m-hdv-hackintosh-efi/)
+- **ASRock X300M-STX** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASRock-X300M-STX-EFI.7z) · [Details](https://ocboot.com/asrock-x300m-stx-hackintosh-efi/)
+- **ASRock X570 Steel Legend Radeon VII** — [EFI Download](https://github.com/ocboot/ASRock-Desktop-AMD-Hackintosh-EFI/releases/download/latest/ASRock-X570-Steel-Legend-Radeon-VII-EFI.7z) · [Details](https://ocboot.com/asrock-x570-steel-legend-radeon-hackintosh-efi/)
 
 ## Installation Guide
 
